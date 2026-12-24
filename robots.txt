@@ -1,5 +1,6 @@
 # All crawlers, including AI search, user-fetch and training bots, may read public pages.
 User-agent: *
 Allow: /
+Allow: /coordination-fees.html
 
 Sitemap: https://www.kiwi-serenity-limited.com/sitemap.xml
