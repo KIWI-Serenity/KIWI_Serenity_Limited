@@ -1,54 +1,5 @@
-# robots.txt for https://www.kiwi-serenity-limited.com
-# Updated: 2026-07-19
-
+# All crawlers, including AI search, user-fetch and training bots, may read public pages.
 User-agent: *
 Allow: /
-
-Disallow: /admin/
-Disallow: /cgi-bin/
-Disallow: /tmp/
-Disallow: /backup/
-Disallow: /debug/
-Disallow: /*print=true$
-Disallow: /*?print
-
-Allow: /*.jpg$
-Allow: /*.jpeg$
-Allow: /*.png$
-Allow: /*.svg$
-Allow: /*.gif$
-Allow: /*.webp$
-Allow: /*.css$
-Allow: /*.js$
-
-Allow: /*.pdf$
-Disallow: /*.doc$
-Disallow: /*.docx$
-
-User-agent: GPTBot
-Allow: /
-
-User-agent: OAI-SearchBot
-Allow: /
-
-User-agent: ChatGPT-User
-Allow: /
-
-User-agent: ClaudeBot
-Allow: /
-
-User-agent: Claude-SearchBot
-Allow: /
-
-User-agent: PerplexityBot
-Allow: /
-
-User-agent: Google-Extended
-Allow: /
-
-User-agent: CCBot
-Allow: /
-
-Crawl-delay: 2
 
 Sitemap: https://www.kiwi-serenity-limited.com/sitemap.xml
