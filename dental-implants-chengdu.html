@@ -55,94 +55,38 @@
       --ivory: #fbf8f3;
       --mist: #eef1f5;
       --wine: #7d2b2b;
-
       --muted: #5a6672;
       --line: #dde3ea;
       --white: #fff;
-      --soft: #eef1f5;
-      --danger: #7d2b2b;
       --shadow: 0 18px 50px rgba(16,22,29,.10);
       --radius: 22px;
     }
-
     *{box-sizing:border-box}
     html{scroll-behavior:smooth;scroll-padding-top:120px}
-    body{
-      margin:0;
-      background:var(--ivory);
-      color:var(--ink);
-      font:16px/1.65 system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;
-      overflow-x:hidden;
-    }
+    body{margin:0;background:var(--ivory);color:var(--ink);font:16px/1.65 system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;overflow-x:hidden}
     a{color:var(--navy)}
-    a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{
-      outline:3px solid var(--amber);
-      outline-offset:2px;
-    }
+    a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:3px solid var(--amber);outline-offset:2px}
     .container{width:min(1140px,calc(100% - 40px));margin:auto}
-
     .topbar{background:var(--ink);color:#dbe3ea;font-size:.87rem}
     .topbar .container{display:flex;justify-content:space-between;gap:16px;align-items:center;padding:9px 0;flex-wrap:wrap}
     .topbar a{color:#fff;text-decoration:none}
-
-    header{
-      background:rgba(251,248,243,.96);
-      border-bottom:1px solid var(--line);
-      position:sticky;top:0;z-index:20;
-      backdrop-filter:blur(10px);
-    }
+    header{background:rgba(251,248,243,.96);border-bottom:1px solid var(--line);position:sticky;top:0;z-index:20;backdrop-filter:blur(10px)}
     .nav{display:flex;align-items:center;justify-content:space-between;gap:24px;min-height:76px}
-
-    .brand{
-      display:flex;align-items:center;gap:12px;
-      font-weight:800;letter-spacing:.02em;
-      color:var(--ink);text-decoration:none;line-height:1.12;
-      min-width:0;
-    }
-    .brand-logo{
-      width:56px;height:56px;object-fit:contain;
-      border-radius:50%;background:#fff;border:1px solid var(--line);
-      padding:4px;flex:0 0 56px;
-    }
+    .brand{display:flex;align-items:center;gap:12px;font-weight:800;letter-spacing:.02em;color:var(--ink);text-decoration:none;line-height:1.12;min-width:0}
+    .brand-logo{width:56px;height:56px;object-fit:contain;border-radius:50%;background:#fff;border:1px solid var(--line);padding:4px;flex:0 0 56px}
     .brand-text{display:block;min-width:0}
-    .brand small{
-      display:block;font-size:.68rem;color:var(--muted);
-      font-weight:600;letter-spacing:.11em;text-transform:uppercase;margin-top:5px;
-    }
-
+    .brand small{display:block;font-size:.68rem;color:var(--muted);font-weight:600;letter-spacing:.11em;text-transform:uppercase;margin-top:5px}
     .navlinks{display:flex;gap:22px;align-items:center;font-size:.92rem}
     .navlinks a{text-decoration:none;color:var(--ink);white-space:nowrap}
     .navlinks a:hover{color:var(--amber-deep)}
-
-    .btn{
-      display:inline-flex;align-items:center;justify-content:center;gap:9px;
-      border:1px solid transparent;border-radius:999px;
-      padding:13px 21px;text-decoration:none;
-      font:inherit;font-weight:700;font-size:.95rem;line-height:1.2;
-      cursor:pointer;transition:.18s ease;
-      max-width:100%;
-    }
+    .btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;border:1px solid transparent;border-radius:999px;padding:13px 21px;text-decoration:none;font:inherit;font-weight:700;font-size:.95rem;line-height:1.2;cursor:pointer;transition:.18s ease;max-width:100%}
     .btn-primary{background:var(--amber);color:var(--ink)}
     .btn-primary:hover{background:var(--gold-bright);transform:translateY(-1px)}
-    .btn-outline{
-      border-color:rgba(198,139,60,.55);
-      color:var(--ink);
-      background:transparent;
-    }
+    .btn-outline{border-color:rgba(198,139,60,.55);color:var(--ink);background:transparent}
     .btn-outline:hover{background:rgba(198,139,60,.10)}
-
-    .hero{
-      padding:74px 0 60px;
-      background:
-        radial-gradient(circle at 85% 15%, rgba(198,139,60,.10) 0, transparent 36%),
-        linear-gradient(135deg,#fbf8f3 0%,#eef1f5 100%);
-    }
+    .hero{padding:74px 0 60px;background:radial-gradient(circle at 85% 15%, rgba(198,139,60,.10) 0, transparent 36%),linear-gradient(135deg,#fbf8f3 0%,#eef1f5 100%)}
     .hero-grid{display:grid;grid-template-columns:1.06fr .94fr;align-items:center;gap:54px}
-    .eyebrow{
-      display:inline-block;color:var(--amber-deep);
-      font-size:.76rem;font-weight:800;letter-spacing:.14em;
-      text-transform:uppercase;margin-bottom:17px;
-    }
+    .eyebrow{display:inline-block;color:var(--amber-deep);font-size:.76rem;font-weight:800;letter-spacing:.14em;text-transform:uppercase;margin-bottom:17px}
     h1,h2,h3{line-height:1.16;margin:0 0 16px;letter-spacing:-.025em}
     h1{font-size:clamp(2.5rem,5vw,4.45rem);max-width:720px;overflow-wrap:break-word}
     h2{font-size:clamp(1.9rem,3vw,2.7rem);overflow-wrap:break-word}
@@ -150,216 +94,84 @@
     .lead{font-size:1.16rem;line-height:1.65;color:#39454f;max-width:650px}
     .hero-actions{display:flex;gap:12px;flex-wrap:wrap;margin:28px 0 20px}
     .micro{font-size:.84rem;color:var(--muted)}
-
-    .hero-image{
-      min-height:0;
-      border-radius:30px;
-      overflow:hidden;
-      position:relative;
-      box-shadow:var(--shadow);
-      background:#10161d;
-      display:flex;
-      flex-direction:column;
-      min-width:0;
-    }
-    .hero-image img{
-      width:100%;
-      max-width:100%;
-      height:auto;
-      max-height:none;
-      object-fit:contain;
-      display:block;
-      background:#10161d;
-    }
-    .image-note{
-      position:static;
-      margin:10px 12px 12px;
-      padding:13px 16px;
-      border-radius:14px;
-      background:rgba(16,22,29,.94);
-      color:#fff;
-      font-size:.85rem;
-      line-height:1.5;
-    }
-
-    .emergency-note{
-      margin:22px 0 0;
-      padding:16px 18px;
-      border-radius:14px;
-      background:#fbf1f1;
-      border:1px solid rgba(125,43,43,.30);
-      color:var(--wine);
-      font-size:.92rem;
-      line-height:1.55;
-    }
+    .hero-image{min-height:0;border-radius:30px;overflow:hidden;position:relative;box-shadow:var(--shadow);background:#10161d;display:flex;flex-direction:column;min-width:0}
+    .hero-image img{width:100%;max-width:100%;height:auto;max-height:none;object-fit:contain;display:block;background:#10161d}
+    .image-note{position:static;margin:10px 12px 12px;padding:13px 16px;border-radius:14px;background:rgba(16,22,29,.94);color:#fff;font-size:.85rem;line-height:1.5}
+    .emergency-note{margin:22px 0 0;padding:16px 18px;border-radius:14px;background:#fbf1f1;border:1px solid rgba(125,43,43,.30);color:var(--wine);font-size:.92rem;line-height:1.55}
     .emergency-note strong{color:#5e1f1f}
-
-    .emergency-note--dark{
-      background:rgba(255,255,255,.08);
-      border-color:rgba(198,139,60,.55);
-      color:#fff;
-    }
+    .emergency-note--dark{background:rgba(255,255,255,.08);border-color:rgba(198,139,60,.55);color:#fff}
     .emergency-note--dark strong{color:var(--gold-bright)}
-
     .trust-strip{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
     .trust-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;padding:20px 0}
     .trust-item{display:flex;gap:12px;align-items:center;font-size:.94rem;font-weight:650;min-width:0}
-    .check{
-      width:28px;height:28px;border-radius:50%;
-      background:rgba(198,139,60,.14);color:var(--amber-deep);
-      display:grid;place-items:center;font-weight:900;flex:0 0 28px;
-    }
-
+    .check{width:28px;height:28px;border-radius:50%;background:rgba(198,139,60,.14);color:var(--amber-deep);display:grid;place-items:center;font-weight:900;flex:0 0 28px}
     section{padding:78px 0}
     .section-intro{max-width:740px;color:var(--muted);font-size:1.05rem;margin-bottom:32px}
-
     .cards{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
-    .card{
-      background:#fff;border:1px solid var(--line);
-      border-radius:var(--radius);padding:25px;
-      box-shadow:0 8px 30px rgba(16,22,29,.035);
-      min-width:0;
-    }
+    .card{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:25px;box-shadow:0 8px 30px rgba(16,22,29,.035);min-width:0}
     .card p{color:var(--muted);margin:0}
-    .number{
-      font-size:.77rem;letter-spacing:.12em;text-transform:uppercase;
-      color:var(--amber-deep);font-weight:850;margin-bottom:14px;
-    }
-
+    .number{font-size:.77rem;letter-spacing:.12em;text-transform:uppercase;color:var(--amber-deep);font-weight:850;margin-bottom:14px}
     .soft-section{background:var(--mist)}
     .split{display:grid;grid-template-columns:1fr 1fr;gap:52px;align-items:start}
     .tick-list,.plain-list{padding:0;margin:20px 0 0;list-style:none}
-    .tick-list li,.plain-list li{
-      padding:11px 0;border-bottom:1px solid var(--line);
-      display:flex;gap:12px;align-items:flex-start;
-    }
+    .tick-list li,.plain-list li{padding:11px 0;border-bottom:1px solid var(--line);display:flex;gap:12px;align-items:flex-start}
     .tick-list li:before{content:"✓";font-weight:900;color:var(--amber-deep)}
     .plain-list li:before{content:"•";font-size:1.2rem;color:var(--amber);line-height:1.2}
-
-    .notice{
-      border-left:4px solid var(--amber);
-      background:#fdf6ea;
-      padding:18px 20px;
-      border-radius:0 14px 14px 0;
-      color:#57452e;
-      font-size:.93rem;
-      margin-top:22px;
-    }
-
+    .notice{border-left:4px solid var(--amber);background:#fdf6ea;padding:18px 20px;border-radius:0 14px 14px 0;color:#57452e;font-size:.93rem;margin-top:22px}
     .steps{counter-reset:steps;display:grid;grid-template-columns:repeat(4,1fr);gap:15px}
     .step{background:#fff;border:1px solid var(--line);border-radius:18px;padding:21px;min-width:0}
-    .step:before{
-      counter-increment:steps;
-      content:"0" counter(steps);
-      display:block;color:var(--amber);
-      font-weight:850;letter-spacing:.12em;margin-bottom:18px;
-    }
+    .step:before{counter-increment:steps;content:"0" counter(steps);display:block;color:var(--amber);font-weight:850;letter-spacing:.12em;margin-bottom:18px}
     .step p{color:var(--muted);font-size:.92rem;margin:0}
-
-    .cost-box{
-      background:#fff;border:1px solid var(--line);
-      border-radius:var(--radius);padding:28px;box-shadow:var(--shadow);
-      min-width:0;
-    }
-    .cost-row{
-      display:flex;justify-content:space-between;gap:20px;
-      padding:14px 0;border-bottom:1px solid var(--line);
-    }
+    .cost-box{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:28px;box-shadow:var(--shadow);min-width:0}
+    .cost-row{display:flex;justify-content:space-between;gap:20px;padding:14px 0;border-bottom:1px solid var(--line)}
     .cost-row:last-child{border:0}
     .cost-row span:last-child{font-weight:750;text-align:right}
-
     .form-section{background:linear-gradient(145deg,var(--navy),var(--ink));color:#fff}
-    .form-section .section-intro{color:#c9d6e2}
     .form-layout{display:grid;grid-template-columns:.82fr 1.18fr;gap:42px;align-items:start}
     .form-aside{position:sticky;top:110px;min-width:0}
     .form-aside p{color:#c9d6e2}
     .contact-line{padding:13px 0;border-top:1px solid rgba(255,255,255,.18);overflow-wrap:anywhere}
     .contact-line a{color:var(--gold-bright)}
-
-    form{
-      background:#fff;color:var(--ink);
-      border-radius:24px;padding:30px;
-      box-shadow:0 20px 60px rgba(0,0,0,.18);
-      min-width:0;
-    }
+    form{background:#fff;color:var(--ink);border-radius:24px;padding:30px;box-shadow:0 20px 60px rgba(0,0,0,.18);min-width:0}
     .form-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px}
     .field{margin-bottom:16px;min-width:0}
     label{display:block;font-weight:700;font-size:.9rem;margin-bottom:7px}
-    input,select,textarea{
-      width:100%;border:1px solid #cfd7e0;border-radius:11px;
-      padding:12px 13px;font:inherit;color:var(--ink);background:#fff;
-      max-width:100%;
-    }
+    input,select,textarea{width:100%;border:1px solid #cfd7e0;border-radius:11px;padding:12px 13px;font:inherit;color:var(--ink);background:#fff;max-width:100%}
     textarea{min-height:96px;resize:vertical}
     input::placeholder,textarea::placeholder{color:#8a96a2}
     .hint{font-size:.8rem;color:var(--muted);margin-top:6px}
-    .consent{
-      display:flex;gap:10px;align-items:flex-start;
-      font-size:.86rem;color:#3f4b57;margin:12px 0;
-    }
+    .consent{display:flex;gap:10px;align-items:flex-start;font-size:.86rem;color:#3f4b57;margin:12px 0}
     .consent input{width:auto;margin-top:5px}
     .consent a{color:var(--amber-deep)}
-
     .form-alert{display:none;padding:13px 15px;border-radius:12px;margin:14px 0;font-size:.91rem}
     .form-alert.show{display:block}
-    .form-alert.error{
-      background:rgba(125,43,43,.08);
-      color:var(--wine);
-      border:1px solid rgba(125,43,43,.25);
-    }
-    .form-alert.success{
-      background:rgba(198,139,60,.12);
-      color:#5a3f14;
-      border:1px solid rgba(198,139,60,.35);
-    }
+    .form-alert.error{background:rgba(125,43,43,.08);color:var(--wine);border:1px solid rgba(125,43,43,.25)}
+    .form-alert.success{background:rgba(198,139,60,.12);color:#5a3f14;border:1px solid rgba(198,139,60,.35)}
     button[disabled]{opacity:.65;cursor:wait}
     .hp{position:absolute!important;left:-10000px!important;width:1px!important;height:1px!important;overflow:hidden!important}
-
     .faq{max-width:850px}
     details{border-bottom:1px solid var(--line);padding:18px 0}
     summary{font-weight:750;cursor:pointer;overflow-wrap:break-word}
     details p{color:var(--muted);margin:12px 0 0}
-
     .footer{background:var(--ink);color:#c9d3dd;padding:36px 0}
     .footer a{color:#fff}
     .footer-grid{display:flex;justify-content:space-between;gap:26px;align-items:flex-start}
     .footer-brand{display:flex;align-items:center;gap:12px;margin-bottom:6px}
-    .footer-logo{
-      width:46px;height:46px;object-fit:contain;
-      border-radius:50%;background:#fff;padding:4px;flex:0 0 46px;
-    }
+    .footer-logo{width:46px;height:46px;object-fit:contain;border-radius:50%;background:#fff;padding:4px;flex:0 0 46px}
     .legal{font-size:.83rem;color:#b8c4cf;max-width:780px}
     .smallprint{font-size:.78rem;color:#a7b4c0;margin-top:18px}
-
     @media(max-width:900px){
       .hero-grid,.form-layout,.split{grid-template-columns:1fr}
-      .hero-image{min-height:0}
-      .hero-image img{min-height:0}
       .form-aside{position:static}
       .steps{grid-template-columns:repeat(2,1fr)}
       .cards{grid-template-columns:1fr 1fr}
     }
-
     @media(max-width:640px){
       html{scroll-padding-top:150px}
       .container{width:min(100% - 28px,1140px)}
       .topbar .container{align-items:flex-start;flex-direction:column;gap:3px}
-      .nav{
-        min-height:0;
-        padding:12px 0;
-        flex-wrap:wrap;
-        gap:12px;
-        align-items:center;
-      }
-      .navlinks{
-        display:flex;
-        order:3;
-        width:100%;
-        justify-content:flex-start;
-        flex-wrap:wrap;
-        gap:10px 16px;
-        font-size:.9rem;
-      }
+      .nav{min-height:0;padding:12px 0;flex-wrap:wrap;gap:12px;align-items:center}
+      .navlinks{display:flex;order:3;width:100%;justify-content:flex-start;flex-wrap:wrap;gap:10px 16px;font-size:.9rem}
       .nav > .btn{margin-left:auto}
       .hero{padding:48px 0 42px}
       .hero-grid{gap:28px}
@@ -375,7 +187,6 @@
       .brand small{font-size:.62rem}
       .footer-logo{width:40px;height:40px;flex-basis:40px}
     }
-
     @media(max-width:480px){
       .nav > .btn{width:100%;margin-left:0}
       .hero-actions .btn{width:100%}
@@ -402,23 +213,18 @@
   <header>
     <div class="container nav">
       <a class="brand" href="/">
-        <img class="brand-logo" data-logo
-             src="KIWI_Serenity_Limited.png"
-             alt="KIWI Serenity Limited logo"
-             width="56" height="56">
+        <img class="brand-logo" data-logo src="KIWI_Serenity_Limited.png" alt="KIWI Serenity Limited logo" width="56" height="56">
         <span class="brand-text">
           KIWI SERENITY
           <small>New Zealand · Chengdu coordination</small>
         </span>
       </a>
-
       <nav class="navlinks" aria-label="Main navigation">
         <a href="#process">Process</a>
         <a href="#costs">Costs</a>
         <a href="#faq">FAQs</a>
         <a href="#enquiry">Enquire</a>
       </nav>
-
       <a class="btn btn-primary" href="#enquiry">Start an enquiry</a>
     </div>
   </header>
@@ -436,19 +242,13 @@
             <a class="btn btn-outline" href="#process">Understand the process</a>
           </div>
           <div class="micro">No medical advice · No treatment promises · Medical fees paid directly to the provider</div>
-
           <div class="emergency-note">
             <strong>Urgent dental or medical care:</strong>
             If you have severe pain, swelling, fever, trauma, trouble breathing or swallowing, or another urgent symptom, contact a local dentist, doctor or emergency service now. Do not delay local care while considering travel or waiting for a coordination reply.
           </div>
         </div>
-
         <div class="hero-image">
-          <img id="heroImg"
-               src="implant.jpg"
-               alt="Dental care setting used to introduce coordination services"
-               width="1650" height="2000"
-               loading="eager" decoding="async">
+          <img id="heroImg" src="implant.jpg" alt="Dental care setting used to introduce coordination services" width="1650" height="2000" loading="eager" decoding="async">
           <div class="image-note">Your clinical assessment and treatment decisions remain directly between you and the independent dental provider.</div>
         </div>
       </div>
@@ -467,7 +267,6 @@
         <span class="eyebrow">A practical starting point</span>
         <h2>What we can help organise</h2>
         <p class="section-intro">Our role is to make the non-clinical parts of exploring care in Chengdu easier to understand and organise. You remain free to contact providers independently and decide whether to proceed.</p>
-
         <div class="cards">
           <article class="card">
             <div class="number">01 · Before travel</div>
@@ -493,7 +292,6 @@
         <span class="eyebrow">How the enquiry process works</span>
         <h2>Four clear steps before you decide</h2>
         <p class="section-intro">An enquiry is not a booking, clinical assessment or confirmation that a procedure is suitable. Every clinical decision is made by the independent dental provider and you.</p>
-
         <div class="steps">
           <article class="step">
             <h3>Tell us what you need</h3>
@@ -521,7 +319,6 @@
           <span class="eyebrow">Fees and transparency</span>
           <h2>Keep clinical costs and coordination costs separate</h2>
           <p class="section-intro">Dental fees depend on the treating provider’s examination, clinical plan, materials and any additional procedures. We do not promise a saving or quote a clinical treatment price on a provider’s behalf.</p>
-
           <ul class="tick-list">
             <li>Ask the provider for an itemised written estimate.</li>
             <li>Confirm the implant system, components and what is included with the provider.</li>
@@ -530,7 +327,6 @@
             <li>Allow for travel, accommodation, insurance and any return visits.</li>
           </ul>
         </div>
-
         <div class="cost-box">
           <h3>How payments are separated</h3>
           <div class="cost-row"><span>Clinical consultation, imaging and treatment</span><span>Paid directly to provider</span></div>
@@ -548,7 +344,6 @@
           <h2>What KIWI Serenity does not do</h2>
           <p class="section-intro">Clear boundaries protect you and help ensure that clinical decisions stay with appropriately qualified healthcare professionals.</p>
         </div>
-
         <div>
           <ul class="plain-list">
             <li>We do not diagnose, recommend or select a dental treatment.</li>
@@ -566,42 +361,34 @@
       <div class="container faq" id="faq">
         <span class="eyebrow">Questions before you enquire</span>
         <h2>Frequently asked questions</h2>
-
         <details>
           <summary>Can KIWI Serenity tell me whether I need an implant?</summary>
           <p>No. We are a non-clinical coordination company. Only a qualified dental professional who has assessed you can advise on diagnosis, suitability and treatment options.</p>
         </details>
-
         <details>
           <summary>Can I send an X-ray or CBCT scan with this form?</summary>
           <p>No. This initial form is only for general contact and travel-coordination information. Do not submit clinical records, images, passport details or other sensitive information. If you request a provider consultation, we will explain the provider’s direct and secure submission process.</p>
         </details>
-
         <details>
           <summary>Will the treatment be completed in one trip?</summary>
           <p>That depends on the individual clinical plan and the provider’s advice. Some implant pathways involve more than one visit and a healing period. Do not book flights until the provider has explained the proposed stages and timing directly to you.</p>
         </details>
-
         <details>
           <summary>How much does KIWI Serenity charge?</summary>
           <p>Our coordination fee depends on the scope of work requested. Before you accept or pay, we will provide a written description of the service, the fee, what is excluded and the applicable cancellation terms. Provider fees are separate.</p>
         </details>
-
         <details>
           <summary>Who decides which clinic or treatment I use?</summary>
           <p>You decide whether to contact or proceed with any provider. We can explain the administrative coordination options available to us, but we do not make clinical recommendations or guarantee a provider’s services.</p>
         </details>
-
         <details>
           <summary>Can you arrange follow-up after I return home?</summary>
           <p>Where agreed, we can help with non-clinical appointment and communication coordination with the original provider. Clinical review, diagnosis and treatment advice must come from a dental professional. You should discuss local follow-up arrangements with your own dentist before travelling.</p>
         </details>
-
         <details>
           <summary>Do I need a visa to travel to China for dental care?</summary>
           <p>Entry requirements depend on your passport, travel purpose and the rules in force at the time of travel. We do not determine visa eligibility. Check with the relevant Chinese embassy or consulate before making travel arrangements, and explain the purpose of your visit accurately.</p>
         </details>
-
         <details>
           <summary>What should I do if I have urgent dental symptoms?</summary>
           <p>Contact a local dentist, doctor or emergency service immediately. Do not delay urgent care while considering travel or waiting for a coordination reply. This website and the enquiry form are not for emergencies.</p>
@@ -615,7 +402,6 @@
           <span class="eyebrow" style="color:var(--gold-bright)">Start here</span>
           <h2>Tell us what you are exploring.</h2>
           <p>Send a short enquiry and we will respond about the non-clinical coordination process. We aim to reply within two New Zealand business days.</p>
-
           <div class="contact-line">
             <strong>Email</strong><br>
             <a href="mailto:KIWI_Serenity_Limited@outlook.com">KIWI_Serenity_Limited@outlook.com</a>
@@ -624,9 +410,7 @@
             <strong>WhatsApp</strong><br>
             <a href="https://wa.me/64223244938?text=Hello%20KIWI%20Serenity%2C%20I%27d%20like%20general%20information%20about%20dental%20implant%20travel%20coordination.%20I%20will%20not%20send%20medical%20records%20here." target="_blank" rel="noopener noreferrer">+64 22 324 4938</a>
           </div>
-
           <p class="micro" style="color:#c9d6e2">Please do not send medical documents or identity information by ordinary email or WhatsApp.</p>
-
           <div class="emergency-note emergency-note--dark">
             <strong>Not for emergencies:</strong> If you need urgent dental or medical care, contact a local dentist, doctor or emergency service now.
           </div>
@@ -636,7 +420,6 @@
           <form id="implant-enquiry-form" novalidate>
             <h3>Initial coordination enquiry</h3>
             <p class="hint">This form collects only the information needed to respond to your enquiry. Do not include clinical details.</p>
-
             <div class="form-grid">
               <div class="field">
                 <label for="fullName">Full name *</label>
@@ -697,10 +480,9 @@
             </div>
 
             <div class="hp" aria-hidden="true">
-              <label for="website">Leave this field blank</label>
-              <input id="website" name="website" tabindex="-1" autocomplete="off">
+              <label for="_gotcha">Leave this field blank</label>
+              <input id="_gotcha" name="_gotcha" tabindex="-1" autocomplete="off">
             </div>
-
             <input type="hidden" id="startedAt" name="startedAt">
 
             <label class="consent">
@@ -717,7 +499,6 @@
             <button type="submit" class="btn btn-primary" id="submitButton">
               Submit enquiry <span aria-hidden="true">→</span>
             </button>
-
             <p class="hint">Submitting this form does not book an appointment, create a clinical relationship or confirm that any treatment is suitable. Your details are not sent to a dental provider through this form.</p>
           </form>
         </div>
@@ -729,22 +510,17 @@
     <div class="container footer-grid">
       <div>
         <div class="footer-brand">
-          <img class="footer-logo" data-logo
-               src="KIWI_Serenity_Limited.png"
-               alt="KIWI Serenity Limited logo"
-               width="46" height="46">
+          <img class="footer-logo" data-logo src="KIWI_Serenity_Limited.png" alt="KIWI Serenity Limited logo" width="46" height="46">
           <strong>KIWI Serenity Limited</strong>
         </div>
         <div class="smallprint">New Zealand · NZBN 9429053367846</div>
       </div>
-
       <div class="legal">
         KIWI Serenity Limited provides non-clinical information, appointment and travel coordination only.
         It does not provide dental or other healthcare, medical advice, diagnosis, treatment, clinical interpretation or medical translation.
         Dental care is provided independently by the healthcare provider you choose. Treatment fees are separate and paid directly to that provider.
       </div>
     </div>
-
     <div class="container smallprint">
       © 2026 KIWI Serenity Limited ·
       <a href="/privacy.html">Privacy Policy</a> ·
@@ -753,23 +529,18 @@
     </div>
   </footer>
 
+  <!-- 图片与 Logo 回退脚本（合并版） -->
   <script>
     (function () {
       var heroImg = document.getElementById('heroImg');
       if (heroImg) {
         var candidates = [
-          'implant.jpg',
-          'dental.jpg',
-          'assets/implant.jpg',
-          'assets/dental.jpg',
-          'Dental/implant.jpg',
-          'Dental/dental.jpg',
-          '/implant.jpg',
-          '/dental.jpg',
-          '/assets/implant.jpg',
-          '/assets/dental.jpg',
-          'dental-services-banner.jpg',
-          'assets/dental-services-banner.jpg'
+          'implant.jpg','dental.jpg',
+          'assets/implant.jpg','assets/dental.jpg',
+          'Dental/implant.jpg','Dental/dental.jpg',
+          '/implant.jpg','/dental.jpg',
+          '/assets/implant.jpg','/assets/dental.jpg',
+          'dental-services-banner.jpg','assets/dental-services-banner.jpg'
         ];
         var index = 0;
         heroImg.addEventListener('error', function () {
@@ -805,8 +576,11 @@
     })();
   </script>
 
+  <!-- 表单提交脚本 -->
   <script>
     (() => {
+      const FORM_ENDPOINT = 'https://formspree.io/f/xykrjkqk';
+
       const form = document.getElementById('implant-enquiry-form');
       const alertBox = document.getElementById('formAlert');
       const submitButton = document.getElementById('submitButton');
@@ -828,6 +602,21 @@
         alertBox.textContent = text;
       }
 
+      function parseFormspreeError(data) {
+        if (!data) return null;
+
+        if (Array.isArray(data.errors) && data.errors.length) {
+          return data.errors
+            .map(e => e.message || (e.field ? `${e.field}: ${e.message}` : null))
+            .filter(Boolean)
+            .join('; ');
+        }
+
+        if (typeof data.error === 'string') return data.error;
+        if (typeof data.message === 'string') return data.message;
+        return null;
+      }
+
       form.addEventListener('submit', async (event) => {
         event.preventDefault();
         if (!form.reportValidity()) return;
@@ -836,56 +625,43 @@
         submitButton.textContent = 'Submitting…';
         alertBox.className = 'form-alert';
 
-        const params = new URLSearchParams(window.location.search);
+        const formData = new FormData(form);
 
-        const payload = {
-          fullName: form.fullName.value.trim(),
-          email: form.email.value.trim(),
-          country: form.country.value,
-          contactMethod: form.contactMethod.value,
-          phone: form.phone.value.trim(),
-          readiness: form.readiness.value,
-          purpose: form.purpose.value,
-          consent: form.consent.checked,
-          website: form.website.value,
-          elapsedMs: Date.now() - Number(form.startedAt.value || Date.now()),
-          sourcePath: window.location.pathname,
-          utmSource: params.get('utm_source') || '',
-          utmMedium: params.get('utm_medium') || '',
-          utmCampaign: params.get('utm_campaign') || ''
-        };
+        const replyTo = (form.email.value || '').trim();
+        if (replyTo) formData.append('_replyto', replyTo);
+
+        const namePart = (form.fullName.value || '').trim();
+        formData.append('_subject', `Dental implant enquiry${namePart ? ' from ' + namePart : ''}`);
+
+        const params = new URLSearchParams(window.location.search);
+        formData.append('sourcePath', window.location.pathname);
+        ['utm_source', 'utm_medium', 'utm_campaign'].forEach(k => {
+          const v = params.get(k);
+          if (v) formData.append(k, v);
+        });
 
         try {
-          const response = await fetch('/api/enquiries', {
+          const response = await fetch(FORM_ENDPOINT, {
             method: 'POST',
-            headers: {'Content-Type':'application/json','Accept':'application/json'},
-            body: JSON.stringify(payload)
+            body: formData,
+            headers: { 'Accept': 'application/json' }
           });
 
-          const result = await response.json().catch(() => ({}));
-
           if (!response.ok) {
-            throw new Error(result.error || 'We could not submit your enquiry right now.');
+            const errorData = await response.json().catch(() => null);
+            const msg = parseFormspreeError(errorData) || 'We could not submit your enquiry right now.';
+            throw new Error(msg);
           }
-
-          const reference = result.reference ? ` Reference: ${result.reference}.` : '';
 
           form.reset();
           phoneField.hidden = true;
           phoneInput.required = false;
           startedAt.value = String(Date.now());
 
-          showAlert(
-            'success',
-            `Thank you. Your enquiry has been received.${reference} We aim to reply within two New Zealand business days. Please do not reply with medical records or identity documents.`
-          );
-
-          form.scrollIntoView({behavior:'smooth',block:'center'});
+          showAlert('success', 'Thank you. Your enquiry has been received. We aim to reply within two New Zealand business days. Please do not reply with medical records or identity documents.');
+          form.scrollIntoView({ behavior: 'smooth', block: 'center' });
         } catch (error) {
-          showAlert(
-            'error',
-            `${error.message} You can email KIWI_Serenity_Limited@outlook.com or WhatsApp +64 22 324 4938 instead. Please do not send medical records or identity documents through those channels.`
-          );
+          showAlert('error', `${error.message} You can email KIWI_Serenity_Limited@outlook.com or WhatsApp +64 22 324 4938 instead. Please do not send medical records or identity documents through those channels.`);
         } finally {
           submitButton.disabled = false;
           submitButton.innerHTML = 'Submit enquiry <span aria-hidden="true">→</span>';
