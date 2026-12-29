@@ -25,6 +25,7 @@
         "@type": "Organization",
         "name": "KIWI Serenity Limited",
         "url": "https://www.kiwi-serenity-limited.com/",
+        "logo": "https://www.kiwi-serenity-limited.com/KIWI_Serenity_Limited.png",
         "email": "KIWI_Serenity_Limited@outlook.com",
         "telephone": "+64 22 324 4938",
         "identifier": {
@@ -96,6 +97,7 @@
     .ks-header { position: sticky; top: 0; z-index: 1000; background: rgba(16, 22, 29, .98); border-bottom: 2px solid var(--ks-amber); backdrop-filter: blur(12px); }
     .ks-header-inner { min-height: 72px; display: flex; align-items: center; justify-content: space-between; gap: 20px; }
     .ks-brand { display: inline-flex; align-items: center; gap: 11px; min-width: max-content; color: var(--ks-ivory) !important; text-decoration: none; }
+    .ks-brand-logo { width: 44px; height: 44px; flex: 0 0 44px; display: block; border: 1px solid var(--ks-amber); border-radius: 10px; background: #fff; padding: 2px; object-fit: contain; }
     .ks-brand-mark { width: 36px; height: 36px; display: grid; place-items: center; border: 1px solid var(--ks-amber); border-radius: 10px; color: var(--ks-gold); font: 700 19px Georgia, serif; }
     .ks-brand-name { display: block; color: var(--ks-ivory); font-size: 14px; font-weight: 800; letter-spacing: .035em; line-height: 1.15; }
     .ks-brand-sub { display: block; color: #c5cdd5; margin-top: 4px; font-size: 9px; letter-spacing: .13em; text-transform: uppercase; }
@@ -103,21 +105,33 @@
     .ks-nav a { color: #f8f5ef !important; text-decoration: none; font-size: 12px; font-weight: 650; white-space: nowrap; }
     .ks-nav a:hover, .ks-nav a[aria-current="page"] { color: var(--ks-gold) !important; }
     .ks-nav .ks-nav-cta { padding: 8px 13px; border-radius: 999px; background: var(--ks-amber); color: var(--ks-ink) !important; }
-    .ks-hero { position: relative; overflow: hidden; padding: clamp(62px, 8vw, 104px) 0 66px; color: #fff; background: linear-gradient(115deg, rgba(16,22,29,.98), rgba(19,38,59,.95)); }
+    .ks-hero {
+      position: relative;
+      overflow: hidden;
+      padding: clamp(62px, 8vw, 104px) 0 66px;
+      color: #fff;
+      background-color: var(--ks-ink);
+      background-image:
+        linear-gradient(115deg, rgba(16, 22, 29, .90) 0%, rgba(19, 38, 59, .76) 55%, rgba(16, 22, 29, .85) 100%),
+        url("services.jpg");
+      background-size: cover;
+      background-position: center;
+      background-repeat: no-repeat;
+    }
     .ks-hero::after { position: absolute; inset: auto -90px -240px auto; width: 540px; height: 540px; border: 1px solid rgba(227,179,106,.22); border-radius: 50%; box-shadow: 0 0 0 45px rgba(227,179,106,.035), 0 0 0 90px rgba(227,179,106,.025); content: ""; pointer-events: none; }
     .ks-hero-inner { position: relative; z-index: 1; display: grid; grid-template-columns: minmax(0, 1.2fr) minmax(270px, .8fr); align-items: center; gap: 52px; }
     .ks-eyebrow { display: inline-flex; align-items: center; gap: 9px; color: var(--ks-gold); font-size: 11px; font-weight: 800; letter-spacing: .15em; text-transform: uppercase; }
     .ks-eyebrow::before { width: 28px; height: 1px; background: var(--ks-amber); content: ""; }
-    .ks-hero h1 { max-width: 780px; margin: 18px 0 18px; color: #fff !important; font: 600 clamp(2.5rem, 5.2vw, 4.4rem)/1.07 Georgia, "Times New Roman", serif; letter-spacing: -.035em; overflow-wrap: break-word; }
-    .ks-hero p { max-width: 680px; margin: 0; color: #e5e9ed; font-size: clamp(15px, 1.6vw, 18px); }
+    .ks-hero h1 { max-width: 780px; margin: 18px 0 18px; color: #fff !important; font: 600 clamp(2.5rem, 5.2vw, 4.4rem)/1.07 Georgia, "Times New Roman", serif; letter-spacing: -.035em; overflow-wrap: break-word; text-shadow: 0 2px 18px rgba(0,0,0,.35); }
+    .ks-hero p { max-width: 680px; margin: 0; color: #eef2f6; font-size: clamp(15px, 1.6vw, 18px); text-shadow: 0 1px 10px rgba(0,0,0,.45); }
     .ks-hero-actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 28px; }
     .ks-button { display: inline-flex; min-height: 46px; align-items: center; justify-content: center; gap: 9px; padding: 12px 19px; border: 1px solid var(--ks-amber); border-radius: 999px; background: var(--ks-amber); color: var(--ks-ink) !important; text-decoration: none; font-size: 13px; font-weight: 800; transition: background .2s ease, transform .2s ease; max-width: 100%; }
     .ks-button:hover { transform: translateY(-2px); background: var(--ks-gold); border-color: var(--ks-gold); }
-    .ks-button--outline { background: transparent; color: var(--ks-gold) !important; border-color: rgba(227,179,106,.75); }
-    .ks-button--outline:hover { background: rgba(227,179,106,.1); color: var(--ks-gold) !important; }
-    .ks-hero-note { padding: 23px; border: 1px solid rgba(227,179,106,.48); border-radius: 18px; background: rgba(255,255,255,.045); box-shadow: 0 22px 50px rgba(0,0,0,.18); min-width: 0; }
+    .ks-button--outline { background: transparent; color: var(--ks-gold) !important; border-color: rgba(227,179,106,.85); }
+    .ks-button--outline:hover { background: rgba(227,179,106,.16); color: #fff !important; }
+    .ks-hero-note { padding: 23px; border: 1px solid rgba(227,179,106,.55); border-radius: 18px; background: rgba(16, 22, 29, .74); backdrop-filter: blur(10px); box-shadow: 0 22px 50px rgba(0,0,0,.28); min-width: 0; }
     .ks-hero-note strong { display: block; margin-bottom: 8px; color: var(--ks-gold); font: 600 21px Georgia, serif; }
-    .ks-hero-note p { color: #e9edf1; font-size: 13px; }
+    .ks-hero-note p { color: #edf1f5; font-size: 13px; }
     .ks-hero-note .ks-small { display: block; margin-top: 12px; color: #c5cdd5; font-size: 11px; }
     .ks-breadcrumb { padding: 15px 0; color: var(--ks-muted); font-size: 12px; }
     .ks-breadcrumb a { color: var(--ks-navy) !important; font-weight: 700; text-decoration: none; }
@@ -223,6 +237,7 @@
       .ks-video-caption { padding: 14px 15px; }
       .ks-video-fallback { margin: 12px 12px 0; }
       .ks-copyright { font-size: 10px; }
+      .ks-brand-logo { width: 40px; height: 40px; flex: 0 0 40px; }
     }
   </style>
 </head>
@@ -232,7 +247,7 @@
   <header class="ks-header">
     <div class="ks-wrap ks-header-inner">
       <a class="ks-brand" href="/index.html" aria-label="KIWI Serenity Limited home">
-        <span class="ks-brand-mark" aria-hidden="true">K</span>
+        <img class="ks-brand-logo" src="KIWI_Serenity_Limited.png" alt="KIWI Serenity Limited logo">
         <span><span class="ks-brand-name">KIWI SERENITY</span><span class="ks-brand-sub">New Zealand · Chengdu Coordination</span></span>
       </a>
       <nav class="ks-nav" aria-label="Main navigation">
@@ -516,7 +531,10 @@
     <div class="ks-wrap">
       <div class="ks-footer-inner">
         <div>
-          <a class="ks-brand" href="/index.html"><span class="ks-brand-mark" aria-hidden="true">K</span><span><span class="ks-brand-name">KIWI SERENITY LIMITED</span><span class="ks-brand-sub">New Zealand</span></span></a>
+          <a class="ks-brand" href="/index.html">
+            <img class="ks-brand-logo" src="KIWI_Serenity_Limited.png" alt="KIWI Serenity Limited logo">
+            <span><span class="ks-brand-name">KIWI SERENITY LIMITED</span><span class="ks-brand-sub">New Zealand</span></span>
+          </a>
           <p>Non-medical travel and appointment coordination for international visitors to Chengdu, China. All clinical services are provided independently by the relevant healthcare provider.</p>
           <p>Email: <a href="mailto:KIWI_Serenity_Limited@outlook.com" style="color:var(--ks-gold) !important;">KIWI_Serenity_Limited@outlook.com</a> · Phone / WhatsApp: <a href="https://wa.me/64223244938" style="color:var(--ks-gold) !important;">+64 22 324 4938</a></p>
         </div>
