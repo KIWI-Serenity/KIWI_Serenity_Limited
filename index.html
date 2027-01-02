@@ -817,8 +817,7 @@
           <div class="founder-experience-intro">
             <p class="section-kicker">Founder’s first-hand experience</p>
             <h3>My own healthcare experiences in Chengdu, 2024–2026.</h3>
-            <p>After returning from New Zealand, I personally experienced a range of healthcare and dental services in Chengdu. These included a full health check-up in 2024; gastrointestinal endoscopy with polypectomy, impacted wisdom teeth removal, clear-aligner orthodontic treatment and a two-week course of Traditional Chinese Medicine (TCM) in 2025; and dental cleaning with air polishing in 2026.</p>
-            <p>This personal experience gives me a patient’s perspective on appointment arrangements, practical questions, costs and navigating care locally. It does not mean that the same services, providers, prices or arrangements will be suitable or available to another person.</p>
+            <p>After returning from New Zealand, I personally experienced a range of healthcare and dental services in Chengdu. This personal experience gives me a patient’s perspective on appointment arrangements, practical questions, costs and navigating care locally. It does not mean that the same services, providers, prices or arrangements will be suitable or available to another person.</p>
           </div>
 
           <div class="experience-timeline" aria-label="Founder’s healthcare experience by year">
@@ -856,32 +855,32 @@
                   <tr>
                     <td>Full health check-up, including CT</td>
                     <td>2024</td>
-                    <td>≈ USD $150</td>
+                    <td data-price-usd="150" data-price-prefix="≈" data-price-suffix="">≈ USD $150</td>
                   </tr>
                   <tr>
                     <td>Colonoscopy + gastroscopy + polypectomy</td>
                     <td>2025</td>
-                    <td>≈ USD $600</td>
+                    <td data-price-usd="600" data-price-prefix="≈" data-price-suffix="">≈ USD $600</td>
                   </tr>
                   <tr>
                     <td>Removal of two impacted wisdom teeth</td>
                     <td>2025</td>
-                    <td>≈ USD $480 total</td>
+                    <td data-price-usd="480" data-price-prefix="≈" data-price-suffix=" total">≈ USD $480 total</td>
                   </tr>
                   <tr>
                     <td>TCM herbal treatment + moxibustion + acupuncture (two weeks)</td>
                     <td>2025</td>
-                    <td>≈ USD $180</td>
+                    <td data-price-usd="180" data-price-prefix="≈" data-price-suffix="">≈ USD $180</td>
                   </tr>
                   <tr>
                     <td>Invisalign orthodontic treatment</td>
                     <td>2025</td>
-                    <td>≈ USD $4500</td>
+                    <td data-price-usd="4500" data-price-prefix="≈" data-price-suffix="">≈ USD $4500</td>
                   </tr>
                   <tr>
                     <td>Dental cleaning with air polishing</td>
                     <td>2026</td>
-                    <td>≈ USD $30</td>
+                    <td data-price-usd="30" data-price-prefix="≈" data-price-suffix="">≈ USD $30</td>
                   </tr>
                 </tbody>
               </table>
@@ -1295,7 +1294,11 @@
           var localStr = formatMoney(currentCurrency, converted);
           var usdStr = formatMoney('USD', usd);
 
-          node.textContent = (prefix ? prefix + ' ' : '') + '≈ ' + localStr + suffix + ' (' + usdStr + ')';
+          // Strip existing "≈" / "~" from prefix so the converted string does not duplicate it.
+          var cleanPrefix = prefix.replace(/[≈~]/g, '').trim();
+
+          node.textContent =
+            (cleanPrefix ? cleanPrefix + ' ' : '') + '≈ ' + localStr + suffix + ' (' + usdStr + ')';
         });
 
         if (currencyNote) {
